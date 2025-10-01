@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>نظام إدارة المدرسة</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="shool.css">
+</head>
+<body>
+  <header>
+    <h1><i class="fas fa-school"></i> نظام إدارة المدرسة</h1>
+  </header>
+
+  <main class="dashboard">
+    <div class="card admin">
+      <i class="fas fa-user-cog"></i>
+      <h2>إدارة المدرسة</h2>
+      <p>إعدادات المدرسة والمستخدمين</p>
+      <button>دخول</button>
+    </div>
+
+    <div class="card teachers">
+      <i class="fas fa-chalkboard-teacher"></i>
+      <h2>المعلمين</h2>
+      <p>إضافة وتوزيع المعلمين</p>
+      <button>دخول</button>
+    </div>
+
+    <div class="card students">
+      <i class="fas fa-user-graduate"></i>
+      <h2>الطلاب</h2>
+      <p>سجل الطلاب حسب المرحلة</p>
+      <button>دخول</button>
+    </div>
+
+    <div class="card exams">
+      <i class="fas fa-file-alt"></i>
+      <h2>الامتحانات والنتائج</h2>
+      <p>إدخال الدرجات وعرض النتائج</p>
+      <button>دخول</button>
+    </div>
+
+    <div class="card certificates">
+      <i class="fas fa-certificate"></i>
+      <h2>الشهادات</h2>
+      <p>تصميم وطباعة الشهادات</p>
+      <button>دخول</button>
+    </div>
+
+    <div class="card services">
+      <i class="fas fa-concierge-bell"></i>
+      <h2>الخدمات</h2>
+      <p>الترحيلات، الحسابات، المشرفين</p>
+      <button>دخول</button>
+    </div>
+    <a href="admin.html"><button>دخول</button></a>
+<a href="teachers.html"><button>دخول</button></a>
+<a href="students.html"><button>دخول</button></a>
+<a href="exams.html"><button>دخول</button></a>
+<a href="certificates.html"><button>دخول</button></a>
+<a href="services.html"><button>دخول</button></a>
+
+<nav class="top-nav">
+  <ul>
+    <li><a href="dashboard.html">الرئيسية</a></li>
+    <li><a href="students.html">الطلاب</a></li>
+    <li><a href="exams.html">الامتحانات</a></li>
+    <li><a href="logout.php">تسجيل الخروج</a></li>
+  </ul>
+</nav>
+
+<aside class="sidebar">
+  <h3>القائمة</h3>
+  <ul>
+    <li><a href="admin.html">إدارة المدرسة</a></li>
+    <li><a href="teachers.html">المعلمين</a></li>
+    <li><a href="students.html">الطلاب</a></li>
+    <li><a href="exams.html">الامتحانات</a></li>
+    <li><a href="services.html">الخدمات</a></li>
+  </ul>
+</aside>
+
+<form method="POST" action="login.php">
+  <input type="text" name="username" placeholder="اسم المستخدم" required>
+  <input type="password" name="password" placeholder="كلمة المرور" required>
+  <select name="role">
+    <option value="admin">مدير</option>
+    <option value="teacher">معلم</option>
+  </select>
+  <button type="submit">دخول</button>
+</form>
+
+s
+
+<section class="student-management">
+  <h2>إدارة الطلاب</h2>
+  <form>
+    <input type="text" placeholder="اسم الطالب">
+    <select>
+      <option>الأساسي</option>
+      <option>المتوسط</option>
+      <option>الثانوي</option>
+    </select>
+    <button>إضافة</button>
+  </form>
+
+  <table>
+    <tr><th>الاسم</th><th>المرحلة</th><th>الصف</th><th>إجراءات</th></tr>
+    <tr><td>أحمد محمد</td><td>الثانوي</td><td>الثالث</td><td><button>تعديل</button></td></tr>
+  </table>
+</section>
+
+<section class="exam-entry">
+  <h2>إدخال نتائج الامتحانات</h2>
+  <form>
+    <select name="student">
+      <option>أحمد محمد</option>
+    </select>
+    <select name="subject">
+      <option>رياضيات</option>
+    </select>
+    <input type="number" placeholder="الدرجة">
+    <button>حفظ</button>
+  </form>
+</section>
+
+
+
+
+  </main>
+  <body>
+  <aside class="sidebar">
+    <h2>مدرستي</h2>
+    <nav>
+      <a href="#">لوحة التحكم</a>
+      <a href="#">الطلاب</a>
+      <a href="#">الامتحانات</a>
+      <a href="#">الشهادات</a>
+      <a href="#">الإعدادات</a>
+    </nav>
+  </aside>
+
+  <header class="header">
+    <h1>لوحة التحكم</h1>
+    <div class="user-info">مرحبًا، المدير</div>
+  </header>
+
+  <main class="main-content">
+    <section class="cards">
+      <div class="card">
+        <h3>عدد الطلاب</h3>
+        <p>1200</p>
+      </div>
+      <div class="card">
+        <h3>عدد المعلمين</h3>
+        <p>85</p>
+      </div>
+    </section>
+
+    <section class="table-section">
+      <h2>قائمة الطلاب</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>الاسم</th>
+            <th>الصف</th>
+            <th>الحالة</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>أحمد محمد</td>
+            <td>الثامن</td>
+            <td>نشط</td>
+          </tr>
+          <!-- المزيد -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+
+<?php
+$page = $_GET['page'] ?? 'dashboard';
+include("pages/$page.php");
+?>
+
+require('vendor/autoload.php');
+$mpdf = new \Mpdf\Mpdf();
+$mpdf->WriteHTML($html); // $html يحتوي على تصميم الشهادة
+$mpdf->Output('certificate.pdf', 'D');
+
+include('phpqrcode/qrlib.php');
+QRcode::png("https://school-system.com/student?id=123");
+
+<div id="qrcode"></div>
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+<script>
+  new QRCode(document.getElementById("qrcode"), "https://school-system.com/student?id=123");
+</script>
+
+<div class="student-dashboard">
+
+  <!-- بيانات الطالب -->
+  <section class="card">
+    <h3>البيانات الشخصية</h3>
+    <p>الاسم: أحمد محمد</p>
+    <p>الصف: التاسع</p>
+    <p>رقم الهوية: 123456789</p>
+  </section>
+
+  <!-- درجات الامتحانات -->
+  <section class="card">
+    <h3>درجات الامتحانات</h3>
+    <table class="table">
+      <tr><th>المادة</th><th>الدرجة</th></tr>
+      <tr><td>رياضيات</td><td>95</td></tr>
+      <tr><td>علوم</td><td>88</td></tr>
+    </table>
+  </section>
+
+  <!-- طلبات الخدمات -->
+  <section class="card">
+    <h3>طلبات الخدمات</h3>
+    <button>طلب شهادة</button>
+    <button>طلب تحويل</button>
+    <button>تسجيل نشاط</button>
+  </section>
+
+  <!-- الرسائل الواردة -->
+  <section class="card">
+    <h3>الرسائل من الإدارة</h3>
+    <ul>
+      <li>📩 تم اعتماد طلب الشهادة</li>
+      <li>📩 يرجى تحديث بياناتك الشخصية</li>
+    </ul>
+  </section>
+
+  <!-- الإشعارات -->
+  <section class="card notifications">
+    <h3>🔔 إشعارات فورية</h3>
+    <p>📢 تم إعلان نتائج الفصل الدراسي</p>
+  </section>
+
+  <!-- طباعة الشهادة وتصدير PDF -->
+  <section class="card">
+    <h3>الشهادة الأكاديمية</h3>
+    <button onclick="printCertificate()">🖨️ طباعة</button>
+    <button onclick="exportPDF()">📄 تصدير PDF</button>
+  </section>
+
+  <!-- بطاقة الطالب و QR -->
+  <section class="card">
+    <h3>بطاقة الطالب</h3>
+    <p>الاسم: أحمد محمد</p>
+    <p>الرقم الأكاديمي: STU2025</p>
+    <div id="qrcode"></div>
+  </section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+<script>
+  new QRCode(document.getElementById("qrcode"), "https://school-system.com/student?id=123");
+</script>
+
+<div class="student-dashboard">
+
+  <!-- بيانات الطالب -->
+  <section class="card">
+    <h3>البيانات الشخصية</h3>
+    <p>الاسم: أحمد محمد</p>
+    <p>الصف: التاسع</p>
+    <p>رقم الهوية: 123456789</p>
+  </section>
+
+  <!-- درجات الامتحانات -->
+  <section class="card">
+    <h3>درجات الامتحانات</h3>
+    <table class="table">
+      <tr><th>المادة</th><th>الدرجة</th></tr>
+      <tr><td>رياضيات</td><td>95</td></tr>
+      <tr><td>علوم</td><td>88</td></tr>
+    </table>
+  </section>
+
+  <!-- طلبات الخدمات -->
+  <section class="card">
+    <h3>طلبات الخدمات</h3>
+    <button>طلب شهادة</button>
+    <button>طلب تحويل</button>
+    <button>تسجيل نشاط</button>
+  </section>
+
+  <!-- الرسائل الواردة -->
+  <section class="card">
+    <h3>الرسائل من الإدارة</h3>
+    <ul>
+      <li>📩 تم اعتماد طلب الشهادة</li>
+      <li>📩 يرجى تحديث بياناتك الشخصية</li>
+    </ul>
+  </section>
+
+  <!-- الإشعارات -->
+  <section class="card notifications">
+    <h3>🔔 إشعارات فورية</h3>
+    <p>📢 تم إعلان نتائج الفصل الدراسي</p>
+  </section>
+
+  <!-- طباعة الشهادة وتصدير PDF -->
+  <section class="card">
+    <h3>الشهادة الأكاديمية</h3>
+    <button onclick="printCertificate()">🖨️ طباعة</button>
+    <button onclick="exportPDF()">📄 تصدير PDF</button>
+  </section>
+
+  <!-- بطاقة الطالب و QR -->
+  <section class="card">
+    <h3>بطاقة الطالب</h3>
+    <p>الاسم: أحمد محمد</p>
+    <p>الرقم الأكاديمي: STU2025</p>
+    <div id="qrcode"></div>
+  </section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+<script>
+  new QRCode(document.getElementById("qrcode"), "https://school-system.com/student?id=123");
+</script>
+
+<body>
+  <!-- رأس الصفحة -->
+  <header class="header">
+    <h1>لوحة تحكم المعلم</h1>
+    <p>مرحبًا، أ. أحمد - تخصص: رياضيات</p>
+  </header>
+
+  <!-- الشريط الجانبي -->
+  <aside class="sidebar">
+    <nav>
+      <a href="#">الصفوف المكلف بها</a>
+      <a href="#">رفع درجات الطلاب</a>
+      <a href="#">الرسائل من الإدارة</a>
+      <a href="#">الإشعارات</a>
+      <a href="#">كشف الدرجات</a>
+    </nav>
+  </aside>
+
+  <!-- المحتوى الرئيسي -->
+  <main class="main-content">
+
+    <!-- قائمة الصفوف والمواد -->
+    <section class="card">
+      <h3>الصفوف المكلف بها</h3>
+      <ul>
+        <li>الصف التاسع - رياضيات</li>
+        <li>الصف العاشر - إحصاء</li>
+      </ul>
+    </section>
+
+    <!-- نموذج رفع درجات -->
+    <section class="card">
+      <h3>رفع درجات الطلاب</h3>
+      <form>
+        <label>اسم الطالب:</label>
+        <input type="text" placeholder="أدخل الاسم">
+        <label>المادة:</label>
+        <select>
+          <option>رياضيات</option>
+          <option>إحصاء</option>
+        </select>
+        <label>الدرجة:</label>
+        <input type="number" min="0" max="100">
+        <button type="submit">حفظ الدرجة</button>
+      </form>
+    </section>
+
+    <!-- الرسائل -->
+    <section class="card">
+      <h3>الرسائل من الإدارة</h3>
+      <ul>
+        <li>📩 تم تحديد موعد الامتحان النهائي</li>
+        <li>📩 يرجى مراجعة درجات الصف التاسع</li>
+      </ul>
+    </section>
+
+    <!-- الإشعارات -->
+    <section class="card notifications">
+      <h3>🔔 إشعارات فورية</h3>
+      <p>📢 تحديث النظام: تم إضافة خاصية تصدير PDF</p>
+    </section>
+
+    <!-- كشف الدرجات -->
+    <section class="card">
+      <h3>كشف الدرجات</h3>
+      <table class="table">
+        <tr><th>الطالب</th><th>المادة</th><th>الدرجة</th></tr>
+        <tr><td>سارة خالد</td><td>رياضيات</td><td>92</td></tr>
+        <tr><td>محمد علي</td><td>إحصاء</td><td>88</td></tr>
+      </table>
+      <button onclick="window.print()">🖨️ طباعة</button>
+      <button onclick="exportPDF()">📄 تصدير PDF</button>
+    </section>
+
+  </main>
+</body>
+
+<div class="services-dashboard">
+
+  <!-- رأس القسم -->
+  <section class="card header-card">
+    <h2>الخدمات الطلابية</h2>
+    <p>إدارة الطلبات المقدمة من الطلاب</p>
+  </section>
+
+  <!-- بطاقات الخدمات -->
+  <section class="cards">
+    <div class="service-card">
+      <h3>طلب شهادة</h3>
+      <button>عرض الطلبات</button>
+    </div>
+    <div class="service-card">
+      <h3>طلب تحويل</h3>
+      <button>عرض الطلبات</button>
+    </div>
+    <div class="service-card">
+      <h3>تسجيل نشاط</h3>
+      <button>عرض الطلبات</button>
+    </div>
+  </section>
+
+  <!-- جدول الطلبات -->
+  <section class="card">
+    <h3>قائمة الطلبات</h3>
+    <table class="table">
+      <thead>
+        <tr>
+          <th>الطالب</th>
+          <th>نوع الخدمة</th>
+          <th>الحالة</th>
+          <th>الإجراء</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>أحمد محمد</td>
+          <td>شهادة</td>
+          <td>قيد المعالجة</td>
+          <td><button>عرض</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</div>
+
+<div class="teacher-dashboard">
+
+  <!-- رأس الصفحة -->
+  <header class="header">
+    <h1>لوحة تحكم المعلم</h1>
+    <p>الاسم: أ. مجاهد | التخصص: علوم الحاسوب</p>
+  </header>
+
+  <!-- بيانات المعلم -->
+  <section class="card">
+    <h3>الصفوف المكلف بها</h3>
+    <ul>
+      <li>الصف التاسع - برمجة</li>
+      <li>الصف العاشر - قواعد بيانات</li>
+    </ul>
+  </section>
+
+  <!-- رفع درجات الطلاب -->
+  <section class="card">
+    <h3>رفع درجات الطلاب</h3>
+    <form>
+      <label>اسم الطالب:</label>
+      <input type="text" placeholder="أدخل الاسم">
+      <label>المادة:</label>
+      <select>
+        <option>برمجة</option>
+        <option>قواعد بيانات</option>
+      </select>
+      <label>الدرجة:</label>
+      <input type="number" min="0" max="100">
+      <button type="submit">حفظ</button>
+    </form>
+  </section>
+
+  <!-- الرسائل من الإدارة -->
+  <section class="card">
+    <h3>الرسائل من الإدارة</h3>
+    <ul>
+      <li>📩 تم تحديد موعد الامتحان النهائي للصف التاسع</li>
+      <li>📩 يرجى مراجعة درجات الفصل السابق</li>
+    </ul>
+  </section>
+
+  <!-- الإشعارات -->
+  <section class="card notifications">
+    <h3>🔔 إشعارات فورية</h3>
+    <p>📢 تم تحديث النظام وإضافة خاصية تصدير PDF</p>
+  </section>
+
+  <!-- كشف الدرجات -->
+  <section class="card">
+    <h3>كشف الدرجات</h3>
+    <table class="table">
+      <tr><th>الطالب</th><th>المادة</th><th>الدرجة</th></tr>
+      <tr><td>سارة خالد</td><td>برمجة</td><td>95</td></tr>
+      <tr><td>محمد علي</td><td>قواعد بيانات</td><td>88</td></tr>
+    </table>
+    <button onclick="window.print()">🖨️ طباعة</button>
+    <button onclick="exportPDF()">📄 تصدير PDF</button>
+  </section>
+
+</div>
+
+<div class="student-dashboard">
+
+  <!-- رأس الصفحة -->
+  <header class="header">
+    <h1>لوحة تحكم الطالب</h1>
+    <p>مرحبًا، أحمد محمد | الصف: التاسع</p>
+  </header>
+
+  <!-- بيانات الطالب -->
+  <section class="card">
+    <h3>البيانات الشخصية</h3>
+    <p>الرقم الأكاديمي: STU2025</p>
+    <p>تاريخ الميلاد: 2009-05-12</p>
+    <p>الحالة: نشط</p>
+  </section>
+
+  <!-- درجات الامتحانات -->
+  <section class="card">
+    <h3>درجات الامتحانات</h3>
+    <table class="table">
+      <tr><th>المادة</th><th>الدرجة</th></tr>
+      <tr><td>رياضيات</td><td>95</td></tr>
+      <tr><td>علوم</td><td>88</td></tr>
+    </table>
+  </section>
+
+  <!-- طلبات الخدمات -->
+  <section class="card">
+    <h3>الخدمات الطلابية</h3>
+    <button>طلب شهادة</button>
+    <button>طلب تحويل</button>
+    <button>تسجيل نشاط</button>
+  </section>
+
+  <!-- الرسائل من الإدارة -->
+  <section class="card">
+    <h3>الرسائل من الإدارة</h3>
+    <ul>
+      <li>📩 تم اعتماد طلب الشهادة</li>
+      <li>📩 يرجى تحديث بياناتك الشخصية</li>
+    </ul>
+  </section>
+
+  <!-- الإشعارات -->
+  <section class="card notifications">
+    <h3>🔔 إشعارات فورية</h3>
+    <p>📢 تم إعلان نتائج الفصل الدراسي</p>
+    <p>📢 موعد الامتحان النهائي: 20 سبتمبر</p>
+  </section>
+
+  <!-- بطاقة الطالب و QR -->
+  <section class="card">
+    <h3>بطاقة الطالب</h3>
+    <p>الاسم: أحمد محمد</p>
+    <p>الرقم الأكاديمي: STU2025</p>
+    <div id="qrcode"></div>
+    <button onclick="window.print()">🖨️ طباعة</button>
+    <button onclick="exportPDF()">📄 تصدير PDF</button>
+  </section>
+
+</div>
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل دخول المعلمين</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: #f0f4f8;
+      display: flex; justify-content: center; align-items: center;
+      height: 100vh; margin: 0;
+    }
+    .login-container {
+      background: white; padding: 30px; border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1); width: 320px;
+      text-align: center;
+    }
+    .login-container h2 {
+      margin-bottom: 20px; color: #333;
+    }
+    input {
+      width: 100%; padding: 12px; margin: 10px 0;
+      border: 1px solid #ccc; border-radius: 5px;
+      font-size: 16px;
+    }
+    button {
+      width: 100%; padding: 12px;
+      background-color: #007bff; color: white;
+      border: none; border-radius: 5px;
+      font-size: 16px; cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    a {
+      display: block; margin-top: 10px;
+      color: #007bff; text-decoration: none;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2>تسجيل دخول المعلمين</h2>
+    <input type="text" placeholder="البريد الإلكتروني أو اسم المستخدم">
+    <input type="password" placeholder="كلمة المرور">
+    <button>دخول</button>
+    <a href="#">نسيت كلمة المرور؟</a>
+  </div>
+</body>
+</html>
+
+
+</body>
+</html>
+
